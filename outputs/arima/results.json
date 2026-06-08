@@ -1,0 +1,13 @@
+{
+  "model": "ARIMA(1,1,2)",
+  "stock": "ARCH CAPITAL GROUP (ACGL)",
+  "train_size": 2877,
+  "test_size": 321,
+  "forecast_horizon": 321,
+  "mse": 0.050472,
+  "mae": 0.207718,
+  "rmse": 0.224659,
+  "mape_pct": 4.5789,
+  "accuracy_pct": 95.4211,
+  "aic": -16528.81
+}

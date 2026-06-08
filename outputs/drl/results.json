@@ -1,0 +1,23 @@
+[
+  {
+    "algo": "DQN",
+    "train_total_reward": 41,
+    "train_profits": 1391.4499999999998,
+    "test_total_reward": -14,
+    "test_profits": 1287.991
+  },
+  {
+    "algo": "Double DQN",
+    "train_total_reward": 13,
+    "train_profits": 913.270000000001,
+    "test_total_reward": 9,
+    "test_profits": 394.77999999999895
+  },
+  {
+    "algo": "Dueling Double DQN",
+    "train_total_reward": 37,
+    "train_profits": 2644.1400000000003,
+    "test_total_reward": 30,
+    "test_profits": 3261.8819999999996
+  }
+]
